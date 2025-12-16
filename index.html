@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejemplo de menú de navegación responsive con efectos modernos">
+    <title>Navegación Moderna | Ejercicio 2</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <!-- Navegación Principal -->
+    <nav class="navbar" role="navigation" aria-label="Menú principal">
+        <div class="container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-icon" aria-hidden="true">🚀</span>
+                <span class="logo-text">TechCorp</span>
+            </a>
+
+            <!-- Toggle para móvil (hamburguesa) -->
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-controls="navMenu" aria-expanded="false">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="navMenu" aria-hidden="true">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link active">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#servicios" class="nav-link">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portafolio" class="nav-link">Portafolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#equipo" class="nav-link">Equipo</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link btn-cta">Contactar</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido de ejemplo para demostrar scroll -->
+    <main id="main">
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Navegación Moderna y Responsive</h1>
+            <p>Menú accesible, microinteracciones y diseño adaptable a todos los dispositivos.</p>
+            
+            <div class="features">
+                <article class="feature-card" aria-labelledby="f1">
+                    <h3 id="f1">Efectos Hover</h3>
+                    <p>Los enlaces cambian de color al pasar el cursor con transiciones suaves.</p>
+                </article>
+                <article class="feature-card" aria-labelledby="f2">
+                    <h3 id="f2">Estado Activo</h3>
+                    <p>El enlace actual tiene un estilo diferente para indicar la página actual.</p>
+                </article>
+                <article class="feature-card" aria-labelledby="f3">
+                    <h3 id="f3">Responsive</h3>
+                    <p>El menú se adapta a móviles con un botón hamburguesa y animaciones optimizadas.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="servicios">
+        <div class="container">
+            <h2>Sección de Servicios</h2>
+            <p>Contenido de ejemplo para demostrar la navegación. Desplázate hacia abajo para ver más secciones.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="portafolio">
+        <div class="container">
+            <h2>Sección de Portafolio</h2>
+            <p>Aquí iría el portafolio de proyectos.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="equipo">
+        <div class="container">
+            <h2>Sección del Equipo</h2>
+            <p>Información sobre el equipo de trabajo.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="blog">
+        <div class="container">
+            <h2>Sección del Blog</h2>
+            <p>Artículos y noticias recientes.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="contacto">
+        <div class="container">
+            <h2>Sección de Contacto</h2>
+            <p>Formulario de contacto y datos.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TechCorp. Ejercicio de navegación responsive.</p>
+        </div>
+    </footer>
+    </main>
+
+    <!-- JavaScript para el menú hamburguesa -->
+    <script src="1.js"></script>
+</body>
+</html>
